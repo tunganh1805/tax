@@ -1,0 +1,186 @@
+{
+  "THUẾ GIÁ TRỊ GIA TĂNG": [
+    {
+      "stt": 1,
+      "ten_to_khai": "01/GTGT - Tờ khai thuế giá trị gia tăng (GTGT)",
+      "ten_viet_tat": "01/GTGT",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 2,
+      "ten_to_khai": "02/GTGT - Tờ khai thuế GTGT dành cho dự án đầu tư",
+      "ten_viet_tat": "02/GTGT",
+      "ky_ke_khai": "tháng"
+    },
+    {
+      "stt": 3,
+      "ten_to_khai": "03/GTGT - Tờ khai GTGT theo phương pháp trực tiếp",
+      "ten_viet_tat": "03/GTGT",
+      "ky_ke_khai": "quý"
+    },
+    {
+      "stt": 4,
+      "ten_to_khai": "04/GTGT - Tờ khai GTGT theo phương pháp trực tiếp trên doanh thu",
+      "ten_viet_tat": "04/GTGT",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 5,
+      "ten_to_khai": "05/GTGT - Tờ khai GTGT tạm nộp trên doanh số đối với kinh doanh ngoại tỉnh",
+      "ten_viet_tat": "05/GTGT",
+      "ky_ke_khai": "từng lần phát sinh"
+    },
+    {
+      "stt": 6,
+      "ten_to_khai": "01/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+      "ten_viet_tat": "01/GTGT (TT80/2021)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 7,
+      "ten_to_khai": "02/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+      "ten_viet_tat": "02/GTGT (TT80/2021)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 8,
+      "ten_to_khai": "03/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+      "ten_viet_tat": "03/GTGT (TT80/2021)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 9,
+      "ten_to_khai": "04/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+      "ten_viet_tat": "04/GTGT (TT80/2021)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 10,
+      "ten_to_khai": "05/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+      "ten_viet_tat": "05/GTGT (TT80/2021)",
+      "ky_ke_khai": "từng lần phát sinh"
+    }
+  ],
+  "THUẾ THU NHẬP CÁ NHÂN": [
+    {
+      "stt": 25,
+      "ten_to_khai": "06/KK-TNCN - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "06/KK-TNCN",
+      "ky_ke_khai": "năm"
+    },
+    {
+      "stt": 26,
+      "ten_to_khai": "01/KK-BHDC - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "01/KK-BHDC",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 27,
+      "ten_to_khai": "02TH - Bảng tổng hợp đăng ký người phụ thuộc giảm trừ gia cảnh",
+      "ten_viet_tat": "02TH",
+      "ky_ke_khai": "năm"
+    },
+    {
+      "stt": 28,
+      "ten_to_khai": "01/XS-BHDC - Tờ khai khấu trừ thuế XSHBDC (TT92/2015)",
+      "ten_viet_tat": "01/XS-BHDC",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 29,
+      "ten_to_khai": "05/DS-TNCN - Danh sách cá nhân nhận thu nhập (TT92/2015)",
+      "ten_viet_tat": "05/DS-TNCN",
+      "ky_ke_khai": "năm"
+    },
+    {
+      "stt": 30,
+      "ten_to_khai": "05/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT92/2015)",
+      "ten_viet_tat": "05/KK-TNCN (TT92/2015)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 31,
+      "ten_to_khai": "05/QTT-TNCN - Tờ khai quyết toán thuế TNCN Dành cho tổ chức, cá nhân trả thu nhập chịu thuế từ tiền lương, tiền công cho cá nhân (TT92/2015)",
+      "ten_viet_tat": "05/QTT-TNCN (TT92/2015)",
+      "ky_ke_khai": "năm"
+    },
+    {
+      "stt": 32,
+      "ten_to_khai": "06/TNCN - Tờ khai khấu trừ thuế TNCN (TT92/2015)",
+      "ten_viet_tat": "06/TNCN (TT92/2015)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 33,
+      "ten_to_khai": "05/KK-TNCN - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "05/KK-TNCN (TT156/2013)",
+      "ky_ke_khai": "năm"
+    },
+    {
+      "stt": 34,
+      "ten_to_khai": "02/KK-BHÐC - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "02/KK-BHÐC (TT156/2013)",
+      "ky_ke_khai": "năm"
+    },
+    {
+      "stt": 35,
+      "ten_to_khai": "02/KK-XS - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "02/KK-XS (TT156/2013)",
+      "ky_ke_khai": "năm"
+    },
+    {
+      "stt": 36,
+      "ten_to_khai": "01/KK-XS - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "01/KK-XS (TT156/2013)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 37,
+      "ten_to_khai": "02/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "02/KK-TNCN (TT156/2013)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 38,
+      "ten_to_khai": "01/XSBHĐC - Tờ khai thuế thu nhập cá nhân (TT40/2021)",
+      "ten_viet_tat": "01/XSBHĐC",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 39,
+      "ten_to_khai": "03/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+      "ten_viet_tat": "03/KK-TNCN",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 40,
+      "ten_to_khai": "04/CNV-TNCN - Tờ khai thuế thu nhập cá nhân (TT80/2021)",
+      "ten_viet_tat": "04/CNV-TNCN (TT80/2021)",
+      "ky_ke_khai": "từng lần phát sinh"
+    },
+    {
+      "stt": 41,
+      "ten_to_khai": "04/ÐTV-TNCN - Tờ khai thuế thu nhập cá nhân (TT80/2021)",
+      "ten_viet_tat": "04/ÐTV-TNCN (TT80/2021)",
+      "ky_ke_khai": "từng lần phát sinh"
+    },
+    {
+      "stt": 42,
+      "ten_to_khai": "05/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT80)",
+      "ten_viet_tat": "05/KK-TNCN (TT80/2021)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 43,
+      "ten_to_khai": "06/TNCN - Tờ khai khấu trừ thuế TNCN (TT80)",
+      "ten_viet_tat": "06/TNCN (TT80/2021)",
+      "ky_ke_khai": "tháng/quý"
+    },
+    {
+      "stt": 44,
+      "ten_to_khai": "05/QTT-TNCN - TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP CÁ NHÂN (TT80/2021)",
+      "ten_viet_tat": "05/QTT-TNCN (TT80/2021)",
+      "ky_ke_khai": "năm"
+    }
+  ]
+} 

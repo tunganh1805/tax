@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+  <header>
+    <invoiceNumber>INV-2024-001</invoiceNumber>
+    <date>2024-01-15</date>
+    <dueDate>2024-02-15</dueDate>
+    <currency>VND</currency>
+  </header>
+  
+  <seller>
+    <name>Công ty TNHH ABC</name>
+    <taxCode>0123456789</taxCode>
+    <address>
+      <street>123 Đường ABC</street>
+      <city>Hà Nội</city>
+      <country>Việt Nam</country>
+    </address>
+    <phone>+84-24-12345678</phone>
+    <email>info@abc.com</email>
+  </seller>
+  
+  <buyer>
+    <name>Công ty TNHH XYZ</name>
+    <taxCode>9876543210</taxCode>
+    <address>
+      <street>456 Đường XYZ</street>
+      <city>TP. Hồ Chí Minh</city>
+      <country>Việt Nam</country>
+    </address>
+    <phone>+84-28-87654321</phone>
+    <email>contact@xyz.com</email>
+  </buyer>
+  
+  <items>
+    <item>
+      <id>ITEM001</id>
+      <name>Sản phẩm A</name>
+      <description>Mô tả sản phẩm A</description>
+      <quantity>10</quantity>
+      <unit>cái</unit>
+      <unitPrice>100000</unitPrice>
+      <total>1000000</total>
+    </item>
+    <item>
+      <id>ITEM002</id>
+      <name>Sản phẩm B</name>
+      <description>Mô tả sản phẩm B</description>
+      <quantity>5</quantity>
+      <unit>cái</unit>
+      <unitPrice>200000</unitPrice>
+      <total>1000000</total>
+    </item>
+  </items>
+  
+  <summary>
+    <subtotal>2000000</subtotal>
+    <taxRate>10</taxRate>
+    <taxAmount>200000</taxAmount>
+    <total>2200000</total>
+    <amountInWords>Hai triệu hai trăm nghìn đồng</amountInWords>
+  </summary>
+  
+  <payment>
+    <method>Chuyển khoản</method>
+    <bankName>Ngân hàng TMCP ABC</bankName>
+    <accountNumber>1234567890</accountNumber>
+    <accountName>Công ty TNHH ABC</accountName>
+  </payment>
+  
+  <footer>
+    <notes>Hóa đơn này được tạo tự động</notes>
+    <signature>Người ký: Nguyễn Văn A</signature>
+    <date>2024-01-15</date>
+  </footer>
+</invoice> 

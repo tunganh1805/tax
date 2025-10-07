@@ -1,0 +1,2132 @@
+[
+  {
+    "id": 1,
+    "name": "THUẾ GIÁ TRỊ GIA TĂNG",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "01/GTGT",
+        "name": "01/GTGT - Tờ khai thuế giá trị gia tăng (GTGT)",
+        "period": "01/GTGT",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 2,
+        "code": "02/GTGT",
+        "name": "02/GTGT - Tờ khai thuế GTGT dành cho dự án đầu tư",
+        "period": "02/GTGT",
+        "description": "Tháng"
+      },
+      {
+        "id": 3,
+        "code": "03/GTGT",
+        "name": "03/GTGT - Tờ khai GTGT theo phương pháp trực tiếp",
+        "period": "03/GTGT",
+        "description": "Quý"
+      },
+      {
+        "id": 4,
+        "code": "04/GTGT",
+        "name": "04/GTGT - Tờ khai GTGT theo phương pháp trực tiếp trên doanh thu",
+        "period": "04/GTGT",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 5,
+        "code": "05/GTGT",
+        "name": "05/GTGT - Tờ khai GTGT tạm nộp trên doanh số đối với kinh doanh ngoại tỉnh",
+        "period": "05/GTGT",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "01/GTGT (TT80/2021)",
+        "name": "01/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+        "period": "01/GTGT (TT80/2021)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 7,
+        "code": "02/GTGT (TT80/2021)",
+        "name": "02/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+        "period": "02/GTGT (TT80/2021)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 8,
+        "code": "03/GTGT (TT80/2021)",
+        "name": "03/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+        "period": "03/GTGT (TT80/2021)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 9,
+        "code": "04/GTGT (TT80/2021)",
+        "name": "04/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+        "period": "04/GTGT (TT80/2021)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 10,
+        "code": "05/GTGT (TT80/2021)",
+        "name": "05/GTGT - TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (TT80/2021)",
+        "period": "05/GTGT (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "THUẾ THU NHẬP DOANH NGHIỆP",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "11",
+        "name": "03/TNDN - Tờ khai quyết toán thuế TNDN",
+        "period": "03/TNDN",
+        "description": "Năm"
+      },
+      {
+        "id": 2,
+        "code": "12",
+        "name": "01A/TNDN - Tờ khai thuế TNDN tạm tính",
+        "period": "01A/TNDN",
+        "description": "Quý"
+      },
+      {
+        "id": 3,
+        "code": "13",
+        "name": "GH_TNDN_TT170 - Bảng kê gia hạn thuế TNDN theo TT170",
+        "period": "GH_TNDN_TT170",
+        "description": "Năm"
+      },
+      {
+        "id": 4,
+        "code": "14",
+        "name": "GH_TNDN_TT83 - Bảng kê gia hạn thuế TNDN theo TT83/2012/TT-BTC",
+        "period": "GH_TNDN_TT83",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "15",
+        "name": "01B/TNDN - Tờ khai thuế TNDN tạm tính",
+        "period": "01B/TNDN",
+        "description": "Quý"
+      },
+      {
+        "id": 6,
+        "code": "16",
+        "name": "04/TNDN - Tờ khai thuế TNDN tính theo tỷ lệ thu nhập trên doanh thu",
+        "period": "04/TNDN",
+        "description": "Năm/Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "17",
+        "name": "06/TNDN - Tờ khai thuế thu nhập doanh nghiệp",
+        "period": "06/TNDN",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 8,
+        "code": "18",
+        "name": "05/TNDN - Tờ khai thuế thu nhập doanh nghiệp đối với thu nhập từ chuyển nhượng vốn",
+        "period": "05/TNDN",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 9,
+        "code": "19",
+        "name": "02/TNDN - TỜ KHAI THUẾ THU NHẬP DOANH NGHIỆP",
+        "period": "02/TNDN",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 10,
+        "code": "20",
+        "name": "05/TNDN - Thuế thu nhập doanh nghiệp (TT80/2021)",
+        "period": "05/TNDN (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 11,
+        "code": "21",
+        "name": "06/TNDN - Tờ khai thuế thu nhập doanh nghiệp(TT80/2021)",
+        "period": "06/TNDN (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 12,
+        "code": "22",
+        "name": "04/TNDN - TỜ KHAI THUẾ THU NHẬP DOANH NGHIỆP (TT80/2021)",
+        "period": "04/TNDN (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 13,
+        "code": "23",
+        "name": "02/TNDN - TỜ KHAI THUẾ THU NHẬP DOANH NGHIỆP (TT80/2021)",
+        "period": "02/TNDN (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 14,
+        "code": "24",
+        "name": "03/TNDN - Tờ khai quyết toán thuế TNDN (TT80/2021)",
+        "period": "03/TNDN (TT80/2021)",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "THUẾ THU NHẬP CÁ NHÂN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "25",
+        "name": "06/KK-TNCN - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+        "period": "06/KK-TNCN",
+        "description": "Năm"
+      },
+      {
+        "id": 2,
+        "code": "26",
+        "name": "01/KK-BHDC - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+        "period": "01/KK-BHDC",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 3,
+        "code": "27",
+        "name": "02TH - Bảng tổng hợp đăng ký người phụ thuộc giảm trừ gia cảnh",
+        "period": "02TH",
+        "description": "Năm"
+      },
+      {
+        "id": 4,
+        "code": "28",
+        "name": "01/XS-BHDC - Tờ khai khấu trừ thuế XSHBDC (TT92/2015)",
+        "period": "01/XS-BHDC",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 5,
+        "code": "29",
+        "name": "05/DS-TNCN - Danh sách cá nhân nhận thu nhập (TT92/2015)",
+        "period": "05/DS-TNCN",
+        "description": "Năm"
+      },
+      {
+        "id": 6,
+        "code": "30",
+        "name": "05/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT92/2015)",
+        "period": "05/KK-TNCN (TT92/2015)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 7,
+        "code": "31",
+        "name": "05/QTT-TNCN - Tờ khai quyết toán thuế TNCN Dành cho tổ chức, cá nhân trả thu nhập chịu thuế từ tiền lương, tiền công cho cá nhân (TT92/2015)",
+        "period": "05/QTT-TNCN (TT92/2015)",
+        "description": "Năm"
+      },
+      {
+        "id": 8,
+        "code": "32",
+        "name": "06/TNCN - Tờ khai khấu trừ thuế TNCN (TT92/2015)",
+        "period": "06/TNCN (TT92/2015)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 9,
+        "code": "33",
+        "name": "05/KK-TNCN - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+        "period": "05/KK-TNCN (TT156/2013)",
+        "description": "Năm"
+      },
+      {
+        "id": 10,
+        "code": "34",
+        "name": "02/KK-BHÐC - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+        "period": "02/KK-BHÐC (TT156/2013)",
+        "description": "Năm"
+      },
+      {
+        "id": 11,
+        "code": "35",
+        "name": "02/KK-XS - Tờ khai quyết toán thuế thu nhập cá nhân (TT156/2013)",
+        "period": "02/KK-XS (TT156/2013)",
+        "description": "Năm"
+      },
+      {
+        "id": 12,
+        "code": "36",
+        "name": "01/KK-XS - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+        "period": "01/KK-XS (TT156/2013)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 13,
+        "code": "37",
+        "name": "02/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+        "period": "02/KK-TNCN (TT156/2013)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 14,
+        "code": "38",
+        "name": "01/XSBHĐC - Tờ khai thuế thu nhập cá nhân (TT40/2021)",
+        "period": "01/XSBHĐC",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 15,
+        "code": "39",
+        "name": "03/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT156/2013)",
+        "period": "03/KK-TNCN",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 16,
+        "code": "40",
+        "name": "04/CNV-TNCN - Tờ khai thuế thu nhập cá nhân (TT80/2021)",
+        "period": "04/CNV-TNCN (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 17,
+        "code": "41",
+        "name": "04/ÐTV-TNCN - Tờ khai thuế thu nhập cá nhân (TT80/2021)",
+        "period": "04/ÐTV-TNCN (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 18,
+        "code": "42",
+        "name": "05/KK-TNCN - Tờ khai khấu trừ thuế thu nhập cá nhân (TT80)",
+        "period": "05/KK-TNCN (TT80/2021)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 19,
+        "code": "43",
+        "name": "06/TNCN - Tờ khai khấu trừ thuế TNCN (TT80)",
+        "period": "06/TNCN (TT80/2021)",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 20,
+        "code": "44",
+        "name": "05/QTT-TNCN - TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP CÁ NHÂN (TT80/2021)",
+        "period": "05/QTT-TNCN (TT80/2021)",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "THUẾ TÀI NGUYÊN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "45",
+        "name": "01/TAIN - Tờ khai thuế tài nguyên",
+        "period": "01/TAIN",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "46",
+        "name": "02/TAIN - Tờ khai quyết toán thuế tài nguyên",
+        "period": "02/TAIN",
+        "description": "Năm"
+      },
+      {
+        "id": 3,
+        "code": "47",
+        "name": "01/TAIN - Tờ khai thuế tài nguyên (TT80/2021)",
+        "period": "01/TAIN (TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "48",
+        "name": "02/TAIN - Tờ khai quyết toán thuế tài nguyên (TT80/2021)",
+        "period": "02/TAIN (TT80/2021)",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "THUẾ TIÊU THỤ ĐẶC BIỆT",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "49",
+        "name": "01/TTĐB - Tờ khai thuế tiêu thụ đặc biệt (TT156/2013)",
+        "period": "01/TTĐB",
+        "description": "Từng lần phát sinh/Tháng"
+      },
+      {
+        "id": 2,
+        "code": "50",
+        "name": "01/TTĐB - Tờ khai thuế TTĐB (TT195/2015)",
+        "period": "01/TTĐB",
+        "description": "Từng lần phát sinh/Tháng"
+      },
+      {
+        "id": 3,
+        "code": "51",
+        "name": "01/TTĐB - Tờ khai thuế tiêu thụ đặc biệt (TT80/2021)",
+        "period": "01/TTĐB (TT80/2021)",
+        "description": "Từng lần phát sinh/Tháng"
+      },
+      {
+        "id": 4,
+        "code": "52",
+        "name": "02/TTĐB - Tờ khai thuế tiêu thụ đặc biệt (TT80/2021)",
+        "period": "02/TTĐB (TT80/2021)",
+        "description": "Từng lần phát sinh/Tháng"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "THUẾ NHÀ THẦU",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "53",
+        "name": "01/NTNN - Tờ khai thuế nhà thầu nước ngoài",
+        "period": "01/NTNN",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "54",
+        "name": "01/HKNN - Tờ khai thuế đối với hãng hàng không nước ngoài",
+        "period": "01/HKNN",
+        "description": "Quý"
+      },
+      {
+        "id": 3,
+        "code": "55",
+        "name": "01/VTNN - Tờ khai thuế đối với vận tải nước ngoài",
+        "period": "01/VTNN",
+        "description": "Quý"
+      },
+      {
+        "id": 4,
+        "code": "56",
+        "name": "01/TBH - Tờ khai thuế đối với tổ chức nhận tái bảo hiểm nước ngoài",
+        "period": "01/TBH",
+        "description": "Quý"
+      },
+      {
+        "id": 5,
+        "code": "57",
+        "name": "04/NTNN - Tờ khai quyết toán thuế nhà thầu nước ngoài",
+        "period": "04/NTNN",
+        "description": "Năm"
+      },
+      {
+        "id": 6,
+        "code": "58",
+        "name": "03/NTNN - Tờ khai thuế nhà thầu nước ngoài",
+        "period": "03/NTNN",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "59",
+        "name": "02/NTNN - Tờ khai quyết toán thuế nhà thầu nước ngoài",
+        "period": "02/NTNN",
+        "description": "Năm"
+      },
+      {
+        "id": 8,
+        "code": "60",
+        "name": "01/NTNN - Tờ khai thuế nhà thầu nước ngoài(TT80/2021)",
+        "period": "01/NTNN(TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 9,
+        "code": "61",
+        "name": "03/NTNN - Tờ khai thuế nhà thầu nước ngoài(TT80/2021)",
+        "period": "03/NTNN(TT80/2021)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 10,
+        "code": "62",
+        "name": "01/HKNN - TỜ KHAI THUẾ THU NHẬP DOANH NGHIỆP ĐỐI VỚI HÃNG HÀNG KHÔNG NƯỚC NGOÀI (TT80)",
+        "period": "01/HKNN(TT80/2021)",
+        "description": "Quý"
+      },
+      {
+        "id": 11,
+        "code": "63",
+        "name": "01/TBH - TỜ KHAI THUẾ THU NHẬP DOANH NGHIỆP ĐỐI VỚI TỔ CHỨC NHẬN TÁI BẢO HIỂM NƯỚC NGOÀI (TT80/2021)",
+        "period": "01/TBH(TT80/2021)",
+        "description": "Quý"
+      },
+      {
+        "id": 12,
+        "code": "64",
+        "name": "02/NTNN - TỜ KHAI QUYẾT TOÁN THUẾ NHÀ THẦU NƯỚC NGOÀI (TT80/2021)",
+        "period": "02/NTNN(TT80/2021)",
+        "description": "Năm"
+      },
+      {
+        "id": 13,
+        "code": "65",
+        "name": "04/NTNN - TỜ KHAI QUYẾT TOÁN THUẾ NHÀ THẦU NƯỚC NGOÀI (TT80/2021)",
+        "period": "04/NTNN(TT80/2021)",
+        "description": "Năm"
+      },
+      {
+        "id": 14,
+        "code": "66",
+        "name": "01/VTNN - Tờ khai quyết toán thuế thu nhập doanh nghiệp đối với hãng vận tải nước ngoài (TT80/2021)",
+        "period": "01/VTNN(TT80/2021)",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "BÁO CÁO TÀI CHÍNH",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "67",
+        "name": "TT 95/2008/TT-BTC - Báo cáo tài chính",
+        "period": "TT 95/2008/TT-BTC",
+        "description": "Năm"
+      },
+      {
+        "id": 2,
+        "code": "68",
+        "name": "TT200 - Bộ báo cáo tài chính",
+        "period": "TT200",
+        "description": "Năm"
+      },
+      {
+        "id": 3,
+        "code": "69",
+        "name": "TT202 - Bộ báo cáo tài chính TT 202/2014/TT-BTC (Hợp nhất)",
+        "period": "TT202",
+        "description": "Năm"
+      },
+      {
+        "id": 4,
+        "code": "70",
+        "name": "TT49_Nam - Bộ báo cáo tài chính TT 49/2014/TT-NHNN (Năm)",
+        "period": "TT49_Nam",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "71",
+        "name": "TT49_Hop_Nhat - Bộ báo cáo tài chính TT 49/2014/TT-NHNN (Hợp nhất)",
+        "period": "TT49_Hop_Nhat",
+        "description": "Năm"
+      },
+      {
+        "id": 6,
+        "code": "72",
+        "name": "QĐ 15/2006-BTC - Bộ báo cáo tài chính (TT156/2013)",
+        "period": "QĐ 15/2006-BTC",
+        "description": "Năm"
+      },
+      {
+        "id": 7,
+        "code": "73",
+        "name": "QĐ 48/2006-BTC - Bộ báo cáo tài chính",
+        "period": "QĐ 48/2006-BTC",
+        "description": "Năm"
+      },
+      {
+        "id": 8,
+        "code": "74",
+        "name": "QĐ 16/2006 -NHNN - Bộ báo cáo tài chính",
+        "period": "QĐ 16/2006 -NHNN",
+        "description": "Năm"
+      },
+      {
+        "id": 9,
+        "code": "75",
+        "name": "TT200DayDu - Bộ báo cáo tài chính TT 200/2014/TT-BTC (Giữa niên độ dạng đầy đủ)",
+        "period": "TT200DayDu",
+        "description": "Quý"
+      },
+      {
+        "id": 10,
+        "code": "76",
+        "name": "TT200TomLuoc - Bộ báo cáo tài chính TT 200/2014/TT-BTC (Giữa niên độ dạng tóm lược)",
+        "period": "TT200TomLuoc",
+        "description": "Quý"
+      },
+      {
+        "id": 11,
+        "code": "77",
+        "name": "TT49_GiuaNienDo_DayDu - Bộ báo cáo tài chính TT 49/2014/TT-NHNN (Giữa niên độ dạng đầy đủ)",
+        "period": "TT49_GiuaNienDo_DayDu",
+        "description": "Quý"
+      },
+      {
+        "id": 12,
+        "code": "78",
+        "name": "TT49_GiuaNienDo_TomLuoc - Bộ báo cáo tài chính TT 49/2014/TT-NHNN (Giữa niên độ dạng tóm lược)",
+        "period": "TT49_GiuaNienDo_TomLuoc",
+        "description": "Quý"
+      },
+      {
+        "id": 13,
+        "code": "79",
+        "name": "TT200DayDuHNhat - Bộ báo cáo tài chính TT 200/2014/TT-BTC (Giữa niên độ dạng đầy đủ hợp nhất)",
+        "period": "TT200DayDuHNhat",
+        "description": "Quý"
+      },
+      {
+        "id": 14,
+        "code": "80",
+        "name": "TT200TomLuocHNhat - Bộ báo cáo tài chính TT 200/2014/TT-BTC (Giữa niên độ dạng tóm lược hợp nhất)",
+        "period": "TT200TomLuocHNhat",
+        "description": "Quý"
+      },
+      {
+        "id": 15,
+        "code": "81",
+        "name": "TT49_GiuaNienDo_DayDu_Hnhat - Bộ báo cáo tài chính TT 49/2014/TT-NHNN (Giữa niên độ dạng đầy đủ hợp nhất)",
+        "period": "TT49_GiuaNienDo_DayDu_Hnhat",
+        "description": "Quý"
+      },
+      {
+        "id": 16,
+        "code": "82",
+        "name": "TT49_GiuaNienDo_TomLuoc_Hnhat - Bộ báo cáo tài chính TT 49/2014/TT-NHNN (Giữa niên độ dạng tóm lược hợp nhất)",
+        "period": "TT49_GiuaNienDo_TomLuoc_Hnhat",
+        "description": "Quý"
+      },
+      {
+        "id": 17,
+        "code": "83",
+        "name": "TT133_VuaVaNho_LT_B01a - Bộ báo cáo tài chính dành cho doanh nghiệp vừa và nhỏ hoạt động liên tục mẫu B01a (thông tư 133/2016/TT-BTC)",
+        "period": "TT133_VuaVaNho_LT_B01a",
+        "description": "Năm"
+      },
+      {
+        "id": 18,
+        "code": "84",
+        "name": "TT133_VuaVaNho_LT_B01b - Bộ báo cáo tài chính dành cho doanh nghiệp vừa và nhỏ hoạt động liên tục mẫu B01b (thông tư 133/2016/TT-BTC)",
+        "period": "TT133_VuaVaNho_LT_B01b",
+        "description": "Năm"
+      },
+      {
+        "id": 19,
+        "code": "85",
+        "name": "TT133_VuaVaNho_KLT - Bộ báo cáo tài chính dành cho doanh nghiệp vừa và nhỏ hoạt động không liên tục (thông tư 133/2016/TT-BTC)",
+        "period": "TT133_VuaVaNho_KLT",
+        "description": "Năm"
+      },
+      {
+        "id": 20,
+        "code": "86",
+        "name": "TT133_SieuNho - Bộ báo cáo tài chính dành cho doanh nghiệp siêu nhỏ (thông tư 133/2016/TT-BTC)",
+        "period": "TT133_SieuNho",
+        "description": "Năm"
+      },
+      {
+        "id": 21,
+        "code": "87",
+        "name": "TT107/BCTC - Bộ Báo cáo tài chính TT 107/2014/TT-BTC",
+        "period": "TT107/BCTC",
+        "description": "Năm"
+      },
+      {
+        "id": 22,
+        "code": "88",
+        "name": "TT334/BCTC_Nam - Bộ Báo cáo tài chính TT 334/2016/TT-BTC (Năm)",
+        "period": "TT334/BCTC_Nam",
+        "description": "Năm"
+      },
+      {
+        "id": 23,
+        "code": "89",
+        "name": "TT334/BCTC_HopNhat - Bộ Báo cáo tài chính TT 334/2016/TT-BTC (Hợp nhất)",
+        "period": "TT334/BCTC_HopNhat",
+        "description": "Năm"
+      },
+      {
+        "id": 24,
+        "code": "90",
+        "name": "TT334/BCTC_GiuaNienDo - TT334 - Bộ Báo cáo tài chính TT 334/2016/TT-BTC (Giữa niên độ)",
+        "period": "TT334/BCTC_GiuaNienDo - TT334",
+        "description": "Quý"
+      },
+      {
+        "id": 25,
+        "code": "91",
+        "name": "TT24/BCTC_B01 - (excel)Bộ Báo cáo tài chính TT 24",
+        "period": "TT24/BCTC_B01",
+        "description": "Năm"
+      },
+      {
+        "id": 26,
+        "code": "92",
+        "name": "TT24/BCTC_B01A - (excel)Bộ BCTC theo mẫu B01a của TT133 đáp ứng TT24",
+        "period": "TT24/BCTC_B01A",
+        "description": "Năm"
+      },
+      {
+        "id": 27,
+        "code": "93",
+        "name": "TT24/BCTC_B01B - (excel)Bộ BCTC theo mẫu B01b của TT133 đáp ứng TT24",
+        "period": "TT24/BCTC_B01B",
+        "description": "Năm"
+      },
+      {
+        "id": 28,
+        "code": "94",
+        "name": "BCTC_TT24 - Báo cáo tài chính năm (TT24/2017/TT-BTC)",
+        "period": "BCTC_TT24",
+        "description": "Năm"
+      },
+      {
+        "id": 29,
+        "code": "95",
+        "name": "BCTC_TT24_B01a - Báo cáo tài chính năm (TT24/2017/TT-BTC - mẫu B01a theo TT133)",
+        "period": "BCTC_TT24_B01a - Báo cáo tài chính năm (TT24/2017/TT-BTC",
+        "description": "Năm"
+      },
+      {
+        "id": 30,
+        "code": "96",
+        "name": "BCTC_TT24_B01b - Báo cáo tài chính năm (TT24/2017/TT-BTC - mẫu B01b theo TT133)",
+        "period": "BCTC_TT24_B01b - Báo cáo tài chính năm (TT24/2017/TT-BTC",
+        "description": "Năm"
+      },
+      {
+        "id": 31,
+        "code": "97",
+        "name": "TKhai_BCTC_TT107_DD - Báo cáo tài chính năm đầy đủ (TT107/2017/TT-BTC)",
+        "period": "TKhai_BCTC_TT107_DD",
+        "description": "Năm"
+      },
+      {
+        "id": 32,
+        "code": "98",
+        "name": "TKhai_BCTC_TT107_DG - Báo cáo tài chính năm đơn giản (TT107/2017/TT-BTC)",
+        "period": "TKhai_BCTC_TT107_DG",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "THUẾ MÔN BÀI",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "99",
+        "name": "01/MBAI - Tờ khai lệ phí môn bài (NĐ139/2016)",
+        "period": "01/MBAI",
+        "description": "Năm"
+      },
+      {
+        "id": 2,
+        "code": "100",
+        "name": "01/MBAI - Tờ khai thuế môn bài (TT156/2013)",
+        "period": "01/MBAI(TT156/2013)",
+        "description": "Năm"
+      },
+      {
+        "id": 3,
+        "code": "101",
+        "name": "01/LPMB - Tờ khai lệ phí môn bài (TT80/2021)",
+        "period": "01/LPMB",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "PHÍ VÀ LỆ PHÍ",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "102",
+        "name": "01/BVMT - Tờ khai phí bảo vệ môi trường áp dụng đối với cơ sở khai thác khoáng sản",
+        "period": "01/BVMT",
+        "description": "Tháng"
+      },
+      {
+        "id": 2,
+        "code": "103",
+        "name": "02/BVMT - Tờ khai quyết toán phí bảo vệ môi trường",
+        "period": "02/BVMT",
+        "description": "Năm"
+      },
+      {
+        "id": 3,
+        "code": "104",
+        "name": "01/PHLP - Tờ khai phí, lệ phí",
+        "period": "01/PHLP",
+        "description": "Tháng"
+      },
+      {
+        "id": 4,
+        "code": "105",
+        "name": "02/PHLP - Tờ khai quyết toán phí, lệ phí năm",
+        "period": "02/PHLP",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "106",
+        "name": "01/PHLPNG - TỜ KHAI PHÍ, LỆ PHÍ VÀ CÁC KHOẢN THU KHÁC DO CƠ QUAN ĐẠI DIỆN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Ở NƯỚC NGOÀI THỰC HIỆN THU",
+        "period": "01/PHLPNG",
+        "description": "Quý"
+      },
+      {
+        "id": 6,
+        "code": "107",
+        "name": "01/PBVMT - Tờ khai phí bảo vệ môi trường (TT80/2021)",
+        "period": "01/PBVMT",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "108",
+        "name": "01/PH - Tờ khai phí (TT80/2021)",
+        "period": "01/PH",
+        "description": "Tháng"
+      },
+      {
+        "id": 8,
+        "code": "109",
+        "name": "01/LP - Tờ khai lệ phí (TT80/2021)",
+        "period": "01/LP",
+        "description": "Tháng"
+      },
+      {
+        "id": 9,
+        "code": "110",
+        "name": "02/PBVMT - Tờ khai quyết toán phí bảo vệ môi truờng (TT80/2021)",
+        "period": "02/PBVMT",
+        "description": "Năm"
+      },
+      {
+        "id": 10,
+        "code": "111",
+        "name": "02/PH - Tờ khai quyết toán phí (TT80/2021)",
+        "period": "02/PH",
+        "description": "Năm"
+      },
+      {
+        "id": 11,
+        "code": "112",
+        "name": "02/PHLPNG - Tờ khai quyết toán phí, lệ phí và các khoản thu khác do cơ quan đại diện nước CHXHCN Việt Nam ở nước ngoài thực hiện thu",
+        "period": "02/PHLPNG",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "THUẾ BẢO VỆ MÔI TRƯỜNG",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "113",
+        "name": "01/TBVMT - Tờ khai thuế bảo vệ môi trường",
+        "period": "01/TBVMT",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "114",
+        "name": "01/TBVMT - Tờ khai thuế bảo vệ môi trường theo TT80",
+        "period": "01/TBVMT",
+        "description": "Tháng"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "THUẾ THỦY ĐIỆN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "115",
+        "name": "01/TÐ-GTGT - Tờ khai thuế giá trị gia tăng - thủy điện",
+        "period": "01/TÐ-GTGT",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 2,
+        "code": "116",
+        "name": "03/TÐ-TAIN - Tờ khai thuế tài nguyên",
+        "period": "03/TÐ-TAIN",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 3,
+        "code": "117",
+        "name": "03A/TÐ-TAIN - Tờ khai quyết toán thuế TAIN dành cho CSSX thủy điện",
+        "period": "03A/TÐ-TAIN",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "THUẾ DẦU KHÍ",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "118",
+        "name": "01/KTTSBD - TỜ KHAI THUẾ ĐỐI VỚI HOẠT ĐỘNG KHAI THÁC TÀI SẢN BẢO ĐẢM TRONG THỜI GIAN CHỜ XỬ LÝ (TT80/2021)",
+        "period": "01/KTTSBD",
+        "description": "Quý"
+      },
+      {
+        "id": 2,
+        "code": "119",
+        "name": "01/PTHU-DK - Tờ khai phụ thu tạm tính (TT80/2021)",
+        "period": "01/PTHU-DK",
+        "description": "Quý"
+      },
+      {
+        "id": 3,
+        "code": "120",
+        "name": "03/TNDN-DK - Tờ khai thuế thu nhập doanh nghiệp (TT80/2021)",
+        "period": "03/TNDN-DK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "121",
+        "name": "01/LNCN-PSC - Tờ khai tạm tính tiền lãi dầu, khí nước chủ nhà (TT80/2021)",
+        "period": "01/LNCN-PSC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "122",
+        "name": "01/TAIN-DK - Tờ khai thuế tài nguyên tạm tính đối với dầu khí (TT80/2021)",
+        "period": "01/TAIN-DK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "123",
+        "name": "01/TNDN-DK - Tờ khai thuế thu nhập doanh nghiệp tạm tính đối với dầu khí (TT80/2021)",
+        "period": "01/TNDN-DK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "124",
+        "name": "01/BCTL-DK - Báo cáo sản lượng dầu khí dự kiến khai thác và tỷ lệ tạm nộp thuế (TT80/2021)",
+        "period": "01/BCTL-DK",
+        "description": "Năm"
+      },
+      {
+        "id": 8,
+        "code": "125",
+        "name": "02/PTHU-DK - Tờ khai quyết toán phụ thu (TT80/2021)",
+        "period": "02/PTHU-DK",
+        "description": "Năm"
+      },
+      {
+        "id": 9,
+        "code": "126",
+        "name": "03/PTHU-DK - Tờ khai quyết toán phụ thu (TT80/2021)",
+        "period": "03/PTHU-DK",
+        "description": "Năm"
+      },
+      {
+        "id": 10,
+        "code": "127",
+        "name": "02/TAIN-DK - Tờ khai quyết toán thuế tài nguyên đối với dầu khí (TT80/2021)",
+        "period": "02/TAIN-DK",
+        "description": "Năm"
+      },
+      {
+        "id": 11,
+        "code": "128",
+        "name": "02/LNCN-PSC - Tờ khai quyết toán tiền lãi dầu, khí nước chủ nhà (TT80/2021)",
+        "period": "02/LNCN-PSC",
+        "description": "Năm"
+      },
+      {
+        "id": 12,
+        "code": "129",
+        "name": "02/TNDN-DK - Tờ khai quyết toán thuế thu nhập doanh nghiệp đối với dầu khí (TT80/2021)",
+        "period": "02/TNDN-DK",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "THUẾ KHOÁN VÀ THUÊ TÀI SẢN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "130",
+        "name": "01/KK-TTS - Tờ khai thuế hoạt động cho thuê tài sản",
+        "period": "01/KK-TTS",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "131",
+        "name": "01/CNKD - Tờ khai cá nhân kinh doanh (TT92/2015)",
+        "period": "01/CNKD",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "132",
+        "name": "01/TTS - Tờ khai đối với hoạt động cho thuê tài sản (TT92/2015)",
+        "period": "01/TTS",
+        "description": "Quý/Năm"
+      },
+      {
+        "id": 4,
+        "code": "133",
+        "name": "01/TTS_TT40 - Tờ khai thuế đối với hoạt động cho thuê tài sản (TT40/2021)",
+        "period": "01/TTS_TT40",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "134",
+        "name": "01/CNKD - Tờ khai cá nhân kinh doanh (TT40/2021)",
+        "period": "01/CNKD",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "VIETSOVPRTRO",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "135",
+        "name": "01/LNCN-VSP - Tờ khai tạm tính tiền lãi dầu, khí nước chủ nhà (TT80/2021)",
+        "period": "01/LNCN-VSP",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "136",
+        "name": "01/TK-VSP - TỜ KHAI THUẾ TẠM TÍNH (TT80/2021)",
+        "period": "01/TK-VSP",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "137",
+        "name": "01-1/PTHU-VSP - Tờ khai phụ thu tạm tính(TT80/2021)",
+        "period": "01-1/PTHU-VSP",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "138",
+        "name": "01-1/TNDN-VSP - Tờ khai thuế thu nhập doanh nghiệp tạm tính đối với dầu khí (TT80/2021)",
+        "period": "01-1/TNDN-VSP",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "139",
+        "name": "01/TNS - Tờ khai các khoản thu về hoa hồng dầu khí, tiền đọc và sử dụng tài liệu dầu khí (TT80/2021)",
+        "period": "01/TNS",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "140",
+        "name": "02/TNDN-VSP - Tờ khai quyết toán thuế thu nhập doanh nghiệp (TT80/2021)",
+        "period": "02/TNDN-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 7,
+        "code": "141",
+        "name": "02/LNCN-VSP - Tờ khai quyết toán tiền lãi dầu, khí nước chủ nhà (TT80/2021)",
+        "period": "02/LNCN-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 8,
+        "code": "142",
+        "name": "02/TAIN-VSP - TỜ KHAI QUYẾT TOÁN THUẾ TÀI NGUYÊN ĐỐI VỚI DẦU KHÍ (TT80/2021)",
+        "period": "02/TAIN-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 9,
+        "code": "143",
+        "name": "01/ĐCĐB-VSP - TỜ KHAI ĐIỀU CHỈNH THUẾ ĐẶC BIỆT ĐỐI VỚI KHÍ THIÊN NHIÊN (TT80/2021)",
+        "period": "01/ĐCĐB-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 10,
+        "code": "144",
+        "name": "02/PTHU-VSP - TỜ KHAI QUYẾT TOÁN PHỤ THU (TT80/2021)",
+        "period": "02/PTHU-VSP",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "BIÊN LAI",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "145",
+        "name": "01/ĐK-BL - Tờ khai đăng ký sử dụng biên lai điện tử mẫu số 01/ĐK-BL",
+        "period": "01/ĐK-BL",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "146",
+        "name": "TB01/AC - THÔNG BÁO phát hành biên lai",
+        "period": "TB01/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "147",
+        "name": "BC01/AC - BÁO CÁO về việc nhận in/cung cấp phần mềm tự in biên lai/cung cấp giải pháp biên lai điện tử",
+        "period": "BC01/AC",
+        "description": "Kỳ"
+      },
+      {
+        "id": 4,
+        "code": "148",
+        "name": "BC21/AC - Báo cáo mất, cháy, hỏng biên lai",
+        "period": "BC21/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "149",
+        "name": "TB03/AC - Thông báo kết quả hủy biên lai",
+        "period": "TB03/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "150",
+        "name": "BC7/AC - Báo cáo tình hình sử dụng biên lai",
+        "period": "BC7/AC",
+        "description": "Quý"
+      },
+      {
+        "id": 7,
+        "code": "151",
+        "name": "TT303/BLaiCDD - Bảng kê biên lai chưa sử dụng của cơ quan thu phí, lệ phí chuyển địa điểm khác địa bàn cơ quan thuế quản lý",
+        "period": "TT303/BLaiCDD",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 8,
+        "code": "152",
+        "name": "TT303/ThayDoiTT - Điều chỉnh thông tin tại thông báo phát hành biên lai",
+        "period": "TT303/ThayDoiTT",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "XỔ SỐ ĐIỆN TOÁN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "153",
+        "name": "03/LNCL-XSĐT - TỜ KHAI LỢI NHUẬN CÒN LẠI PHẢI NỘP NGÂN SÁCH NHÀ NƯỚC TỪ HOẠT ĐỘNG KINH DOANH XỔ SỐ",
+        "period": "03/LNCL-XSĐT",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "THUẾ CỔ TỨC LỢI NHUẬN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "154",
+        "name": "01/CTLNÐC - Tờ khai cổ tức, lợi nhuận được chia cho phần vốn nhà nước tại công ty cổ phần, công ty TNHH hai thành viên trở lên có vốn nhà nước do bộ, ngành, địa phương đại diện chủ sở hữu",
+        "period": "01/CTLNÐC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "155",
+        "name": "01/QT-LNCL - Tờ khai quyết toán lợi nhuận sau thuế còn lại sau khi trích lập các quỹ phải nộp ngân sách nhà nước của doanh nghiệp do nhà nước nắm giữ 100% vốn điều lệ",
+        "period": "01/QT-LNCL",
+        "description": "Năm"
+      },
+      {
+        "id": 3,
+        "code": "156",
+        "name": "01/CTLNĐC - Tờ khai cổ tức, lợi nhuận được chia cho phần vốn nhà nước tại công ty cổ phần, công ty TNHH hai thành viên trở lên (TT80/2021)",
+        "period": "01/CTLNĐC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "157",
+        "name": "01/QT-LNCL - Tờ khai quyết toán lợi nhuận sau thuế còn lại sau khi trích lập các quý phải nộp ngân sách nhà nước của doanh nghiệp do nhà nước nắm giữ 100% điều lệ (TT80/2021)",
+        "period": "01/QT-LNCL",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "TỜ KHAI DẦU KHÍ THEO (TT36/2016)",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "158",
+        "name": "03/TNDN-DK - Tờ khai thuế thu nhập doanh nghiệp đối với thu nhập từ chuyển nhượng quyền lợi tham gia hợp đồng dầu khí (TT36/2016)",
+        "period": "03/TNDN-DK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "159",
+        "name": "01/TNDN-DK - Tờ khai thuế thu nhập doanh nghiệp tạm tính đối với dầu khí (TT36/2016)",
+        "period": "01/TNDN-DK",
+        "description": "Tháng/Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "160",
+        "name": "01/TAIN-DK - Tờ khai thuế tài nguyên tạm tính đối với dầu khí (TT36/2016)",
+        "period": "01/TAIN-DK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "161",
+        "name": "01/BCTL-DK - Báo cáo dự kiến sản lượng dầu khí khai thác và tỷ lệ tạm nộp thuế (TT36/2016)",
+        "period": "01/BCTL-DK",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "162",
+        "name": "02/TAIN-DK - Tờ khai quyết toán thuế tài nguyên đối với dầu khí (TT36/2016)",
+        "period": "02/TAIN-DK",
+        "description": "Quý"
+      },
+      {
+        "id": 6,
+        "code": "163",
+        "name": "02/TNDN-DK - Tờ khai quyết toán thuế thu nhập doanh nghiệp đối với dầu khí (TT36/2016)",
+        "period": "02/TNDN-DK",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "TỜ KHAI DẦU KHÍ THEO (TT156/2013)",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "164",
+        "name": "01/TAIN-DK - Tờ khai thuế tài nguyên tạm tính đối với dầu khí (TT156/2013)",
+        "period": "01/TAIN-DK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "165",
+        "name": "01A/TNDN-DK - Tờ khai thuế thu nhập doanh nghiệp tạm tính đối với dầu khí (TT156/2013)",
+        "period": "01A/TNDN-DK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "166",
+        "name": "01B/TNDN-DK - Tờ khai thuế thu nhập doanh nghiệp tạm tính đối với khí thiên nhiên (TT156/2013)",
+        "period": "01B/TNDN-DK",
+        "description": "Quý"
+      },
+      {
+        "id": 4,
+        "code": "167",
+        "name": "02/TNDN-DK - Tờ khai quyết toán thuế TNDN đối với dầu khí (TT156/2013)",
+        "period": "02/TNDN-DK",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "168",
+        "name": "01/BCTL-DK - Báo cáo dự kiến sản lượng dầu khí khai thác và tỷ lệ tạm nộp thuế (TT156/2013)",
+        "period": "01/BCTL-DK",
+        "description": "Năm"
+      },
+      {
+        "id": 6,
+        "code": "169",
+        "name": "02/TAIN-DK - Tờ khai quyết toán thuế tài nguyên (TT156/2013)",
+        "period": "02/TAIN-DK",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "TỜ KHAI DẦU KHÍ THEO (TT176/2014)",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "170",
+        "name": "02/TNDN-VSP - Tờ khai quyết toán thuế thu nhập doanh nghiệp",
+        "period": "02/TNDN-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 2,
+        "code": "171",
+        "name": "02/TAIN-VSP - Tờ khai quyết toán thuế tài nguyên đối với dầu khí",
+        "period": "02/TAIN-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 3,
+        "code": "172",
+        "name": "02/PTHU-VSP - Tờ khai quyết toán phụ thu",
+        "period": "02/PTHU-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 4,
+        "code": "173",
+        "name": "01/ĐCĐB-VSP - Tờ khai điều chỉnh thuế đặc biệt đối với khí thiên nhiên",
+        "period": "01/ĐCĐB-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "174",
+        "name": "01-1/TNDN-VSP - Tờ khai thuế thu nhập doanh nghiệp tạm tính",
+        "period": "01-1/TNDN-VSP",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "175",
+        "name": "01-1/PTHU-VSP - Tờ khai phụ thu tạm tính",
+        "period": "01-1/PTHU-VSP",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "176",
+        "name": "01/TK-VSP - Tờ khai thuế tạm tính",
+        "period": "01/TK-VSP",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 8,
+        "code": "177",
+        "name": "01/ĐCXK-VSP - Tờ khai điều chỉnh thuế xuất khẩu đối với khí thiên nhiên",
+        "period": "01/ĐCXK-VSP",
+        "description": "Năm"
+      },
+      {
+        "id": 9,
+        "code": "178",
+        "name": "01/PHXD - Tờ khai phí xăng dầu",
+        "period": "01/PHXD",
+        "description": "Tháng"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "TỜ KHAI DẦU LÃI THEO (TT56/2008)",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "179",
+        "name": "01A/TNS - Tờ khai thuế và các khoản nộp ngân sách nhà nước",
+        "period": "01A/TNS",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "180",
+        "name": "01B/TNS - Tờ khai thuế và các khoản nộp ngân sách nhà nước",
+        "period": "01B/TNS",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "181",
+        "name": "01C/TNS - Tờ khai các khoản nộp ngân sách nhà nước",
+        "period": "01C/TNS",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "182",
+        "name": "03A/TNS - Báo cáo tổng hợp số thuế và các khoản nộp ngân sách nhà nước",
+        "period": "03A/TNS",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "183",
+        "name": "03B/TNS - Báo cáo tổng hợp số thuế và các khoản nộp ngân sách nhà nước",
+        "period": "03B/TNS",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "GIA HẠN NỘP THUẾ",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "184",
+        "name": "02/TAIN(TT80) - Tờ khai quyết toán thuế tài nguyên mẫu số 02/TAIN (TT80)",
+        "period": "02/TAIN(TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "185",
+        "name": "03/TNDN(TT80) - Tờ khai quyết toán thuế thu nhập doanh nghiệp mẫu số 03/TNDN (TT80)",
+        "period": "03/TNDN(TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "186",
+        "name": "04/TNDN (TT80) - Tờ khai thuế thu nhập doanh nghiệp mẫu số 04/TNDN (TT80)",
+        "period": "04/TNDN (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "187",
+        "name": "05/QTT-TNCN (TT80) - Tờ khai quyết toán thuế thu nhập cá nhân mẫu số 05/QTT-TNCN (TT80)",
+        "period": "05/QTT-TNCN (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "188",
+        "name": "02/PBVMT (TT80) - Tờ khai quyết toán phí bảo vệ môi trường mẫu số 02/PBVMT (TT80)",
+        "period": "02/PBVMT (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "189",
+        "name": "02/PH (TT80) - Tờ khai quyết toán phí mẫu số 02/PH (TT80)",
+        "period": "02/PH (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "190",
+        "name": "02/PHLPNG (TT80) - Tờ khai quyết toán phí, lệ phí do cơ quan đại diện ở nước ngoài thu mẫu số 02/PHLPNG (TT80)",
+        "period": "02/PHLPNG (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 8,
+        "code": "191",
+        "name": "02/NTNN (TT80) - Tờ khai quyết toán thuế nhà thầu nước ngoài mẫu số 02/NTNN (TT80)",
+        "period": "02/NTNN (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 9,
+        "code": "192",
+        "name": "04/NTNN (TT80) - Tờ khai quyết toán thuế nhà thầu nước ngoài mẫu số 04/NTNN (TT80)",
+        "period": "04/NTNN (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 10,
+        "code": "193",
+        "name": "01/VTNN (TT80) - Tờ khai quyết toán thuế thu nhập doanh nghiệp đối với hãng vận tải nước ngoài mẫu số 01/VTNN (TT80)",
+        "period": "01/VTNN (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 11,
+        "code": "194",
+        "name": "02/LNCN-PSC (TT80) - Tờ khai quyết toán tiền lãi dầu, khí nước chủ nhà mẫu số 02/LNCN-PSC (TT80)",
+        "period": "02/LNCN-PSC (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 12,
+        "code": "195",
+        "name": "02/LNCN-VSP (TT80) - Tờ khai quyết toán tiền lãi dầu, khí nước chủ nhà mẫu số 02/LNCN-VSP (TT80)",
+        "period": "02/LNCN-VSP (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 13,
+        "code": "196",
+        "name": "02/TAIN-VSP (TT80) - Tờ khai quyết toán thuế tài nguyên đối với dầu khí mẫu số 02/TAIN-VSP (TT80)",
+        "period": "02/TAIN-VSP (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 14,
+        "code": "197",
+        "name": "01/ĐCĐB-VSP (TT80) - Tờ khai điều chỉnh thuế đặc biệt đối với khí thiên nhiên mẫu số 01/ĐCĐB-VSP (TT80)",
+        "period": "01/ĐCĐB-VSP (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 15,
+        "code": "198",
+        "name": "02/PTHU-VSP (TT80) - Tờ khai quyết toán phụ thu mẫu số 02/PTHU-VSP (TT80)",
+        "period": "02/PTHU-VSP (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 16,
+        "code": "199",
+        "name": "02/TNDN-VSP (TT80) - Tờ khai quyết toán thuế thu nhập doanh nghiệp mẫu số 02/TNDN-VSP (TT80)",
+        "period": "02/TNDN-VSP (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 17,
+        "code": "200",
+        "name": "02/PTHU-DK (TT80) - Tờ khai quyết toán phụ thu mẫu số 02/PTHU-DK (TT80)",
+        "period": "02/PTHU-DK (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 18,
+        "code": "201",
+        "name": "03/PTHU-DK (TT80) - Tờ khai quyết toán phụ thu mẫu số 03/PTHU-DK (TT80)",
+        "period": "03/PTHU-DK (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 19,
+        "code": "202",
+        "name": "02/TAIN-DK (TT80) - Tờ khai quyết toán thuế tài nguyên đối với dầu khí mẫu số 02/TAIN-DK (TT80)",
+        "period": "02/TAIN-DK (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 20,
+        "code": "203",
+        "name": "02/TNDN-DK (TT80) - Tờ khai quyết toán thuế thu nhập doanh nghiệp đối với dầu khí mẫu số 02/TNDN-DK (TT80)",
+        "period": "02/TNDN-DK (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 21,
+        "code": "204",
+        "name": "01/QT-LNCL (TT80) - Tờ khai quyết toán lợi nhuận sau thuế còn lại mẫu số 01/QT-LNCL (TT80)",
+        "period": "01/QT-LNCL (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 22,
+        "code": "205",
+        "name": "01/ĐK-TĐKTT (TT80) - Văn bản đề nghị thay đổi kỳ tính thuế từ tháng sang quý mẫu số 01/ĐK-TĐKTT (TT80)",
+        "period": "01/ĐK-TĐKTT (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 23,
+        "code": "206",
+        "name": "02/XĐ-PNTT (TT80) - Bản xác định số tiền thuế phải nộp theo tháng tăng thêm so với số đã kê khai theo quý mẫu số 02/XĐ-PNTT (TT80)",
+        "period": "02/XĐ-PNTT (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 24,
+        "code": "207",
+        "name": "01/PHLPNG (TT80) - Tờ khai phí, lệ phí và các khoản thu khác do cơ quan đại diện ở nước ngoài thu mẫu số 01/PHLPNG (TT80)",
+        "period": "01/PHLPNG (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 25,
+        "code": "208",
+        "name": "01/HKNN (TT80) - Tờ khai thuế thu nhập doanh nghiệp đối với hãng hàng không nước ngoài mẫu số 01/HKNN (TT80)",
+        "period": "01/HKNN (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 26,
+        "code": "209",
+        "name": "01/TBH (TT80) - Tờ khai thuế thu nhập doanh nghiệp đối với tổ chức nhận tái bảo hiểm nước ngoài mẫu số 01/TBH (TT80)",
+        "period": "01/TBH (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 27,
+        "code": "210",
+        "name": "01/PTHU-DK (TT80) - Tờ khai phụ thu tạm tính mẫu số 01/PTHU-DK (TT80)",
+        "period": "01/PTHU-DK (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 28,
+        "code": "211",
+        "name": "01-1/KTTSBĐ (TT80) - Phụ lục bảng kê chi tiết số thuế phải nộp đối với hoạt động khai thác tài sản bảo đảm trong thời gian chờ xử lý mẫu số 01-1/KTTSBĐ (TT80)",
+        "period": "01-1/KTTSBĐ (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 29,
+        "code": "212",
+        "name": "01/ĐCĐB-VSP (TT80) - Tờ khai điều chỉnh thuế đặc biệt đối với khí thiên nhiên mẫu số 01/ĐCĐB-VSP (TT80)",
+        "period": "01/ĐCĐB-VSP (TT80)",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 30,
+        "code": "213",
+        "name": "DNMGTD_2022 - Giấy đề nghị giảm tiền thuê đất (QĐ 01/2023/QĐ-TTg)",
+        "period": "DNMGTD_2022",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 31,
+        "code": "214",
+        "name": "GDNGHNT_2023 - GIẤY ĐỀ NGHỊ GIA HẠN NỘP THUẾ VÀ TIỀN THUÊ ĐẤT",
+        "period": "GDNGHNT_2023",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 32,
+        "code": "215",
+        "name": "GHNTTTDB - Giấy đề nghị gia hạn thời hạn nộp thuế tiêu thụ đặc biệt (NĐ 36/2023/NĐ-CP)",
+        "period": "GHNTTTDB",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 33,
+        "code": "216",
+        "name": "DNMGTD_2023 - Giấy đề nghị giảm tiền thuê đất năm 2023 (QĐ số 25/2023/QĐ-TTg)",
+        "period": "DNMGTD_2023",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 34,
+        "code": "217",
+        "name": "GDNGHNT_2024 - GIẤY ĐỀ NGHỊ GIA HẠN NỘP THUẾ VÀ TIỀN THUÊ ĐẤT",
+        "period": "GDNGHNT_2024",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 35,
+        "code": "218",
+        "name": "GHNTTTDB - Giấy đề nghị gia hạn thời hạn nộp thuế tiêu thụ đặc biệt (NĐ 65/2024/NĐ-CP)",
+        "period": "GHNTTTDB",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 36,
+        "code": "219",
+        "name": "01/MGTH - Văn bản đề nghị miễn (giảm) mẫu số 01/MGTH",
+        "period": "01/MGTH",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 37,
+        "code": "220",
+        "name": "GDNGHNT_2025 - Giấy đề nghị gia hạn nộp thuế và tiền thuê đất (NĐ 82/2025/NĐ-CP)",
+        "period": "GDNGHNT_2025",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 38,
+        "code": "221",
+        "name": "GHNTTTDB_2025 - Giấy đề nghị gia hạn thời hạn nộp thuế tiêu thụ đặc biệt (NĐ 81/2025/NĐ-CP)",
+        "period": "GHNTTTDB_2025",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 39,
+        "code": "222",
+        "name": "DNGTTD - Giấy đề nghị giảm tiền thuê đất năm 2020",
+        "period": "DNGTTD",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 40,
+        "code": "223",
+        "name": "01/MTCN - Tờ khai đề nghị miễn tiền chậm nộp (Nghị định 92)",
+        "period": "01/MTCN",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 41,
+        "code": "224",
+        "name": "DNMGTD - Giấy đề nghị giảm tiền thuê đất (QĐ 27/2021/QĐ-TTg)",
+        "period": "DNMGTD",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 42,
+        "code": "225",
+        "name": "GDNGHNT_2022 - GIẤY ĐỀ NGHỊ GIA HẠN NỘP THUẾ VÀ TIỀN THUÊ ĐẤT",
+        "period": "GDNGHNT_2022",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 43,
+        "code": "226",
+        "name": "01/BLDT - Báo cáo tình hình sử dụng biên lại thu phí, lệ phí (Biên lai điện tử).",
+        "period": "01/BLDT",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "TỜ KHAI TEM ĐIỆN TỬ",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "227",
+        "name": "01/TEM - Đăng ký sử dụng tem điện tử",
+        "period": "01/TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "228",
+        "name": "03/TEM - Đơn đề nghị mua tem điện tử thuốc lá hoặc tem điện tử rượu sản xuất để tiêu thụ trong nước",
+        "period": "03/TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "229",
+        "name": "TEM - Phiếu xuất tem điện tử rượu/thuốc lá",
+        "period": "TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "230",
+        "name": "02/TEM - Kế hoạch mua/mua bổ sung tem điện tử thuốc lá hoặc tem điện tử rượu sản xuất để tiêu thụ trong nước",
+        "period": "02/TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "231",
+        "name": "04/TEM - Thông báo kết quả hủy tem điện tử thuốc lá hoặc tem điện tử rượu sản xuất để tiêu thụ trong nước",
+        "period": "04/TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "232",
+        "name": "05/TEM - Báo cáo mất, cháy tem điện tử thuốc lá hoặc tem điện tử rượu sản xuất để tiêu thụ trong nước",
+        "period": "05/TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "233",
+        "name": "06/TEM - Đề nghị sáp nhập, chia, tách/chuyển cơ quan thuế quản lý tem điện tử thuốc lá hoặc tem điện tử rượu sản xuất để tiêu thụ trong nước",
+        "period": "06/TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 8,
+        "code": "234",
+        "name": "07/TEM - Bảng tổng hợp dữ liệu tem điện tử gửi Cơ quan thuế",
+        "period": "07/TEM",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 9,
+        "code": "235",
+        "name": "PXuatTDT_NhaIn - Phiếu xuất tem điện tử",
+        "period": "PXuatTDT_NhaIn",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "TỜ KHAI XĂNG DẦU",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "236",
+        "name": "01 - Báo cáo sản lượng mua xăng dầu",
+        "period": "01_XD",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 2,
+        "code": "237",
+        "name": "02 - Báo cáo về hoạt động bán hàng",
+        "period": "02_XD",
+        "description": "Tháng/Quý"
+      },
+      {
+        "id": 3,
+        "code": "238",
+        "name": "03 - Báo cáo kết quả hoạt động kinh doanh",
+        "period": "03_XD",
+        "description": "Quý"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "TỜ KHAI ĐẤT ĐAI",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "239",
+        "name": "02/TK-SDDPNN - Tờ khai thuế sử dụng đất phi nông nghiệp",
+        "period": "02/TK-SDDPNN",
+        "description": "Năm"
+      },
+      {
+        "id": 2,
+        "code": "240",
+        "name": "02/TK-SDDPNN_TT80 - Tờ khai thuế sử dụng đất phi nông nghiệp (TT80/2021)",
+        "period": "02/TK-SDDPNN_TT80",
+        "description": "Năm"
+      },
+      {
+        "id": 3,
+        "code": "241",
+        "name": "01/SDDNN - Tờ khai thuế sử dụng đất nông nghiệp",
+        "period": "01/SDDNN",
+        "description": "Năm"
+      },
+      {
+        "id": 4,
+        "code": "242",
+        "name": "03/SDDNN - Tờ khai sử dụng đất nông nghiệp",
+        "period": "03/SDDNN",
+        "description": "Năm"
+      },
+      {
+        "id": 5,
+        "code": "243",
+        "name": "01/TMĐN - TỜ KHAI TIỀN THUÊ ÐẤT, THUÊ MẶT NƯỚC",
+        "period": "01/TMĐN",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "TỜ KHAI HÓA ĐƠN ĐIỆN TỬ",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "244",
+        "name": "03/DL-HĐĐT - TỜ KHAI DỮ LIỆU HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA",
+        "period": "03/DL-HĐĐT",
+        "description": "Tháng/Quý"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "TỜ KHAI ĐẠI LÝ THUẾ",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "245",
+        "name": "MAU_2.10_DLT - Thông báo về việc thực hiện hợp đồng dịch vụ với đại lý thuế",
+        "period": "MAU_2.10_DLT",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "246",
+        "name": "MAU_2.6 - Đơn Đăng ký cấp, cấp lại giấy xác nhận kinh doanh dịch vụ làm thủ tục về thuế",
+        "period": "MAU_2.6",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "247",
+        "name": "MAU_2.8 - Thông báo thay đổi thông tin nhân viên đại lý thuế",
+        "period": "MAU_2.8",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "248",
+        "name": "MAU_2.9 - Báo cáo tình hình hoạt động đại lý thuế",
+        "period": "MAU_2.9",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "249",
+        "name": "MAU_2.10 - Thông báo về việc thực hiện hợp đồng dịch vụ với đại lý thuế",
+        "period": "MAU_2.10",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "TỜ KHAI LỢI NHUẬN NƯỚC NGOÀI",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "250",
+        "name": "TB LNNN - Thông báo về việc chuyển lợi nhuận ra nước ngoài",
+        "period": "TB LNNN",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "CHUYỂN ĐỔI SỞ HỮU,NHƯỢNG VỐN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "251",
+        "name": "01/CNV - TỜ KHAI SỐ THU TỪ CHUYỂN NHƯỢNG VỐN NHÀ NƯỚC, THU TỪ CHUYỂN NHƯỢNG QUYỀN MUA CỔ PHẦN VÀ THU TỪ CHUYỂN NHƯỢNG QUYỀN GÓP VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP",
+        "period": "01/CNV",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "252",
+        "name": "02/QT-CNV - TỜ KHAI QUYẾT TOÁN SỐ THU TỪ CHUYỂN NHƯỢNG VỐN NHÀ NƯỚC, THU CHUYỂN NHƯỢNG QUYỀN MUA CỔ PHẦN VÀ THU TỪ CHUYỂN NHƯỢNG QUYỀN GÓP VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP",
+        "period": "02/QT-CNV",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "253",
+        "name": "02/QT-SXCDK - TỜ KHAI QUYẾT TOÁN SỐ THU TỪ CÁC HÌNH THỨC SẮP XẾP, CHUYỂN ĐỔI KHÁC",
+        "period": "02/QT-SXCDK",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "254",
+        "name": "01/CLVCSH-VDL - TỜ KHAI SỐ THU TỪ CHÊNH LỆCH VỐN CHỦ SỞ HỮU LỚN HƠN VỐN ĐIỀU LỆ TẠI DOANH NGHIỆP",
+        "period": "01/CLVCSH-VDL",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 5,
+        "code": "255",
+        "name": "01/CPH - TỜ KHAI SỐ THU TỪ CỔ PHẦN HÓA DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP",
+        "period": "01/CPH",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 6,
+        "code": "256",
+        "name": "02/QT-CPH - TỜ KHAI QUYẾT TOÁN SỐ THU TỪ CỔ PHẦN HÓA DOANH NGHIỆP, ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP",
+        "period": "02/QT-CPH",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "THAY ĐỔI KỲ TÍNH THUẾ",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "257",
+        "name": "01/ĐK-TĐKTT - Văn bản đề nghị thay đổi kỳ tính thuế từ tháng sang quý",
+        "period": "01/ĐK-TĐKTT",
+        "description": "Năm"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "NCCNN HOẶC BÊN ĐƯỢC ỦY QUYỀN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "258",
+        "name": "03/NCCNN - TỜ KHAI THUẾ ĐỐI VỚI HOẠT ĐỘNG KINH DOANH THƯƠNG MẠI ĐIỆN TỬ TẠI VIỆT NAM",
+        "period": "03/NCCNN",
+        "description": "Tháng"
+      },
+      {
+        "id": 2,
+        "code": "259",
+        "name": "04/NCCNN - Danh sách theo dõi số tiền chuyển cho các nhà cung cấp ở nước ngoài",
+        "period": "04/NCCNN",
+        "description": "Tháng"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "THÔNG BÁO HÓA ĐƠN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "260",
+        "name": "TB01/AC - Thông báo phát hành hóa đơn",
+        "period": "TB01/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 2,
+        "code": "261",
+        "name": "TB03/AC - Thông báo kết quả hủy hóa đơn",
+        "period": "TB03/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 3,
+        "code": "262",
+        "name": "TB04/AC - Thông báo điều chỉnh thông tin tại thông báo phát hành hóa đơn",
+        "period": "TB04/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "263",
+        "name": "TB01/AC_HDDT - Thông báo phát hành hóa đơn điện tử",
+        "period": "TB01/AC_HDDT",
+        "description": "Từng lần phát sinh"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "BÁO CÁO HÓA ĐƠN",
+    "declarations": [
+      {
+        "id": 1,
+        "code": "264",
+        "name": "TT37/2010 - Báo cáo sử dụng chứng từ khấu trừ thuế TNCN tự in (Hết hiệu lực)",
+        "period": "TT37/2010",
+        "description": "Quý"
+      },
+      {
+        "id": 2,
+        "code": "265",
+        "name": "BC26/AC - Báo cáo tình hình sử dụng hóa đơn",
+        "period": "BC26/AC",
+        "description": "Quý"
+      },
+      {
+        "id": 3,
+        "code": "266",
+        "name": "BC21/AC - Báo cáo mất,cháy,hỏng hóa đơn",
+        "period": "BC21/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 4,
+        "code": "267",
+        "name": "BC01/AC - Báo cáo tình hình nhận in hóa đơn",
+        "period": "BC01/AC",
+        "description": "Kỳ/Qúy"
+      },
+      {
+        "id": 5,
+        "code": "268",
+        "name": "BC26/AC - Báo cáo tình hình sử dụng hóa đơn - theo tháng",
+        "period": "BC26/AC - Báo cáo tình hình sử dụng hóa đơn",
+        "description": "Tháng"
+      },
+      {
+        "id": 6,
+        "code": "269",
+        "name": "BCT/AC-HÐÐT - Báo cáo về việc truyền hóa đơn điện tử",
+        "period": "BCT/AC-HÐÐT",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 7,
+        "code": "270",
+        "name": "BC26/AC - Báo cáo tình hình sử dụng hóa đơn theo số lượng",
+        "period": "BC26/AC",
+        "description": "Quý"
+      },
+      {
+        "id": 8,
+        "code": "271",
+        "name": "BK01/AC - Bảng kê hóa đơn chưa sử dụng của tổ chức, cá nhân chuyển địa điểm kinh doanh khác địa bàn cơ quan thuế quản lý",
+        "period": "BK01/AC",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 9,
+        "code": "272",
+        "name": "QDAP_HDDT - Quyết định áp dụng hoá đơn điện tử",
+        "period": "QDAP_HDDT",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 10,
+        "code": "273",
+        "name": "TT37/2010 - Báo cáo sử dụng chứng từ khấu trừ thuế TNCN tự in",
+        "period": "TT37/2010",
+        "description": "Quý"
+      },
+      {
+        "id": 11,
+        "code": "274",
+        "name": "02 - Thông báo kết quả hủy tem rượu",
+        "period": "02_TBKQ",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 12,
+        "code": "275",
+        "name": "03 - Mất tem rượu",
+        "period": "03_MTR",
+        "description": "Từng lần phát sinh"
+      },
+      {
+        "id": 13,
+        "code": "276",
+        "name": "06 - Sử dụng tem rượu",
+        "period": "06_SDTR",
+        "description": "Quý"
+      }
+    ]
+  }
+]
